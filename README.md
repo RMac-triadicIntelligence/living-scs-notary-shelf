@@ -73,7 +73,8 @@ It does not re-execute the test batteries.
 `MANIFEST_v114.sha256` and `MANIFEST_v115.sha256` attest that the files they
 name, at the paths they name inside those packs, have the SHA-256 values
 they list. `SHA256SUMS` at the repository root is a separate list, made when
-this shelf was published. It covers every file in the repository except
+this shelf was published. Its `README.md` and `LICENSE` entries were updated on
+2026-12-25 with the license change. It covers every file in the repository except
 `SHA256SUMS` itself: the sealed packs (including the original manifest
 files, unmodified), the verification logs, this README, and `LICENSE`.
 
@@ -92,7 +93,6 @@ A matching hash means **these bytes**. It does not mean anything else.
 
 ## License
 
-Apache License, Version 2.0. See `LICENSE`. The short Soulshine copyright
-notice at the end of `LICENSE` is the same notice used on sibling
-repositories (including `raised-not-rented`). No license header was added
+Business Source License 1.1. Licensor: Soulshine. Non-production use is free; production use requires a commercial license from the Licensor. On 2030-12-25 the work converts to the Apache License, Version 2.0. Copies published before 2026-12-25 remain available under Apache-2.0 as published.
+See `LICENSE`. No license header was added
 inside the sealed trees; doing so would change the hashes.
